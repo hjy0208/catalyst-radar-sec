@@ -1,9 +1,1260 @@
 {
-  "generated_at": "2026-12-03T21:28:46.791618+00:00",
+  "generated_at": "2026-12-04T10:59:54.805914+00:00",
   "source": "SEC EDGAR latest 8-K/6-K via GitHub Actions",
   "collector_version": "0.2.17",
-  "excluded": 69,
+  "excluded": 49,
   "events": [
+    {
+      "cik": "723254",
+      "company": "CINTAS CORP",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - CINTAS CORP (0000723254) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0000950103-26-018828 Size: 273 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/0000950103-26-018828-index.htm",
+      "accession": "0000950103-26-018828",
+      "ticker": "CTAS",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "results, the combined company’s plans, objectives, expectations and intentions, and other statements that are not historical facts.",
+        "detail": "CINCINNATI, OH, December 2, 2026 — Cintas Corporation (Nasdaq:",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "results, the combined company’s plans, objectives, expectations and intentions, and other statements that are not historical facts.",
+        "CINCINNATI, OH, December 2, 2026 — Cintas Corporation (Nasdaq:"
+      ],
+      "body_excerpt": "results, the combined company’s plans, objectives, expectations and intentions, and other statements that are not historical facts. CINCINNATI, OH, December 2, 2026 — Cintas Corporation (Nasdaq:",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": false,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1894525",
+      "company": "Apimeds Pharmaceuticals US, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Apimeds Pharmaceuticals US, Inc. (0001894525) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126524 Size: 271 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026126524/0001213900-26-126524-index.htm",
+      "accession": "0001213900-26-126524",
+      "ticker": "APUS",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "logs, customer information and confidential agreements will stay in Voat’s access-controlled storage.",
+        "detail": "(NYSE American: APUS), has signed a 2-year master maintenance and service agreement with Dubai-based",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "logs, customer information and confidential agreements will stay in Voat’s access-controlled storage.",
+        "(NYSE American: APUS), has signed a 2-year master maintenance and service agreement with Dubai-based"
+      ],
+      "body_excerpt": "logs, customer information and confidential agreements will stay in Voat’s access-controlled storage. (NYSE American: APUS), has signed a 2-year master maintenance and service agreement with Dubai-based",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": false,
+        "has_duration": false,
+        "has_future": false,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1603015",
+      "company": "Via Transportation, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Via Transportation, Inc. (0001603015) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001603015-26-000037 Size: 727 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603015/000160301526000037/0001603015-26-000037-index.htm",
+      "accession": "0001603015-26-000037",
+      "ticker": "VIA",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "Clara Fain has decided to conclude her tenure as Chief Financial Officer, will support smooth transition and remain an advisor through December 31, 2027; Alex Lavoie, currently Co-Chief Operating Officer, to succeed her effective March 2, 2027.",
+        "detail": "— December 3, 2026 — Via Transportation, Inc.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "Clara Fain has decided to conclude her tenure as Chief Financial Officer, will support smooth transition and remain an advisor through December 31, 2027; Alex Lavoie, currently Co-Chief Operating Officer, to succeed her effective March 2, 2027.",
+        "— December 3, 2026 — Via Transportation, Inc."
+      ],
+      "body_excerpt": "Clara Fain has decided to conclude her tenure as Chief Financial Officer, will support smooth transition and remain an advisor through December 31, 2027; Alex Lavoie, currently Co-Chief Operating Officer, to succeed her effective March 2, 2027. — December 3, 2026 — Via Transportation, Inc.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": true,
+        "item": "7.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "7.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "833040",
+      "company": "FRANKLIN UNIVERSAL TRUST",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - FRANKLIN UNIVERSAL TRUST (0000833040) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487257 Size: 416 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/833040/000119312526487257/0001193125-26-487257-index.htm",
+      "accession": "0001193125-26-487257",
+      "ticker": "FT",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "809708",
+      "company": "TEMPLETON EMERGING MARKETS FUND",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - TEMPLETON EMERGING MARKETS FUND (0000809708) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487256 Size: 453 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/809708/000119312526487256/0001193125-26-487256-index.htm",
+      "accession": "0001193125-26-487256",
+      "ticker": "EMF",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1662684",
+      "company": "KULR Technology Group, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - KULR Technology Group, Inc. (0001662684) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134401 Size: 191 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926134401/0001104659-26-134401-index.htm",
+      "accession": "0001104659-26-134401",
+      "ticker": "KULR",
+      "exchange": "NYSE",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "2053927",
+      "company": "Wintergreen Acquisition Corp.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Wintergreen Acquisition Corp. (0002053927) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001829126-26-013105 Size: 313 KB Item 5.07: Submission of Matters to a Vote of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.07: Submission of Matters to a Vote of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626013105/0001829126-26-013105-index.htm",
+      "accession": "0001829126-26-013105",
+      "ticker": "WTGUU",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "919893",
+      "company": "TEMPLETON DRAGON FUND INC",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - TEMPLETON DRAGON FUND INC (0000919893) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487244 Size: 295 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/919893/000119312526487244/0001193125-26-487244-index.htm",
+      "accession": "0001193125-26-487244",
+      "ticker": "TDF",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1847345",
+      "company": "Aspire-Lakewood Holdings, Inc.",
+      "form": "8-K/A",
+      "filing_date": "2026-12-03",
+      "title": "8-K/A - Aspire-Lakewood Holdings, Inc. (0001847345) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055289 Size: 731 KB Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226055289/0001493152-26-055289-index.htm",
+      "accession": "0001493152-26-055289",
+      "ticker": "ASBPW",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "1602409",
+      "company": "FingerMotion, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - BLUEFLARE, INC. (0001602409) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055288 Size: 213 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226055288/0001493152-26-055288-index.htm",
+      "accession": "0001493152-26-055288",
+      "ticker": "FNGR",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1233087",
+      "company": "FRANKLIN LTD DURATION INCOME TRUST",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - FRANKLIN LTD DURATION INCOME TRUST (0001233087) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487228 Size: 475 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1233087/000119312526487228/0001193125-26-487228-index.htm",
+      "accession": "0001193125-26-487228",
+      "ticker": "FTF",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1984060",
+      "company": "Atlas Energy Solutions Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Atlas Energy Solutions Inc. (0001984060) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487220 Size: 207 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526487220/0001193125-26-487220-index.htm",
+      "accession": "0001193125-26-487220",
+      "ticker": "AESI",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "Lager is a director nominee for, and if elected will serve on the board of directors of, RingCentral, Inc.",
+        "detail": "Austin, TX – December 3, 2026 – Atlas Energy Solutions Inc.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "Lager is a director nominee for, and if elected will serve on the board of directors of, RingCentral, Inc.",
+        "Austin, TX – December 3, 2026 – Atlas Energy Solutions Inc."
+      ],
+      "body_excerpt": "Lager is a director nominee for, and if elected will serve on the board of directors of, RingCentral, Inc. Austin, TX – December 3, 2026 – Atlas Energy Solutions Inc.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": false,
+        "item": "7.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "7.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "2052959",
+      "company": "Lionsgate Studios Corp.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Lionsgate Studios Corp. (0002052959) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0002052959-26-000087 Size: 605 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2052959/000205295926000087/0002052959-26-000087-index.htm",
+      "accession": "0002052959-26-000087",
+      "ticker": "LION",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1716947",
+      "company": "Ensysce Biosciences, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Ensysce Biosciences, Inc. (0001716947) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055285 Size: 263 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226055285/0001493152-26-055285-index.htm",
+      "accession": "0001493152-26-055285",
+      "ticker": "ENSC",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "ballot also includes an increase in our authorized shares, an update to our equity incentive plan, the election of two directors, advisory",
+        "detail": "Our share price is below Nasdaq’s $1.00 minimum, and if we don’t fix that, we risk losing our listing.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "ballot also includes an increase in our authorized shares, an update to our equity incentive plan, the election of two directors, advisory",
+        "Our share price is below Nasdaq’s $1.00 minimum, and if we don’t fix that, we risk losing our listing."
+      ],
+      "body_excerpt": "ballot also includes an increase in our authorized shares, an update to our equity incentive plan, the election of two directors, advisory Our share price is below Nasdaq’s $1.00 minimum, and if we don’t fix that, we risk losing our listing.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": false,
+        "has_duration": false,
+        "has_future": false,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1/EX-99",
+      "summary_documents": [
+        "EX-99.1",
+        "EX-99"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "45012",
+      "company": "HALLIBURTON CO",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - HALLIBURTON CO (0000045012) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0000045012-26-000080 Size: 177 KB Item 8.01: Other Events",
+      "items": "Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/0000045012-26-000080-index.htm",
+      "accession": "0000045012-26-000080",
+      "ticker": "HAL",
+      "exchange": "NYSE",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "906709",
+      "company": "NEKTAR THERAPEUTICS",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - NEKTAR THERAPEUTICS (0000906709) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126509 Size: 212 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 8.01: Other Events",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/906709/000121390026126509/0001213900-26-126509-index.htm",
+      "accession": "0001213900-26-126509",
+      "ticker": "NKTR",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1828536",
+      "company": "Energy Vault Holdings, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Energy Vault Holdings, Inc. (0001828536) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001828536-26-000128 Size: 274 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1828536/000182853626000128/0001828536-26-000128-index.htm",
+      "accession": "0001828536-26-000128",
+      "ticker": "NRGV",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "Energy Vault expects construction to ramp up, with commercial operations targeted for 2028.",
+        "detail": "Concurrent with delivering the ACEN 200MW BESS, we are progressing well under our Build, Own and Operate model broadly across the continent as with the Stoney Creek BESS, our long duration 8-hour 125 MW/1 GWh project, which has now secured state development approval and formal grid interconnection approval following the award in New South Wales of the 14-year LTESA offtake agreement.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "Energy Vault expects construction to ramp up, with commercial operations targeted for 2028.",
+        "Concurrent with delivering the ACEN 200MW BESS, we are progressing well under our Build, Own and Operate model broadly across the continent as with the Stoney Creek BESS, our long duration 8-hour 125 MW/1 GWh project, which has now secured state development approval and formal grid interconnection approval following the award in New South Wales of the 14-year LTESA offtake agreement."
+      ],
+      "body_excerpt": "Energy Vault expects construction to ramp up, with commercial operations targeted for 2028. Concurrent with delivering the ACEN 200MW BESS, we are progressing well under our Build, Own and Operate model broadly across the continent as with the Stoney Creek BESS, our long duration 8-hour 125 MW/1 GWh project, which has now secured state development approval and formal grid interconnection approval following the award in New South Wales of the 14-year LTESA offtake agreement.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": false,
+        "item": "7.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "7.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1591670",
+      "company": "Farmland Partners Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Farmland Partners Inc. (0001591670) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134391 Size: 209 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1591670/000110465926134391/0001104659-26-134391-index.htm",
+      "accession": "0001104659-26-134391",
+      "ticker": "FPI",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "The Company does not intend to discuss or disclose developments about the process unless and until otherwise",
+        "detail": "DENVER, December 3, 2026--(BUSINESS WIRE)--Farmland Partners Inc.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "The Company does not intend to discuss or disclose developments about the process unless and until otherwise",
+        "DENVER, December 3, 2026--(BUSINESS WIRE)--Farmland Partners Inc."
+      ],
+      "body_excerpt": "The Company does not intend to discuss or disclose developments about the process unless and until otherwise DENVER, December 3, 2026--(BUSINESS WIRE)--Farmland Partners Inc.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": true,
+        "item": "7.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "7.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1326205",
+      "company": "IGC Pharma, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - IGC Pharma, Inc. (0001326205) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001185185-26-005766 Size: 258 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005766/0001185185-26-005766-index.htm",
+      "accession": "0001185185-26-005766",
+      "ticker": "IGC",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "plan amendments and the Company’s clinical and AI development activities.",
+        "detail": "its 2026 Annual Meeting of Stockholders (the “Annual Meeting”), held on December 2, 2026.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "plan amendments and the Company’s clinical and AI development activities.",
+        "its 2026 Annual Meeting of Stockholders (the “Annual Meeting”), held on December 2, 2026."
+      ],
+      "body_excerpt": "plan amendments and the Company’s clinical and AI development activities. its 2026 Annual Meeting of Stockholders (the “Annual Meeting”), held on December 2, 2026.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": true,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1178670",
+      "company": "ALNYLAM PHARMACEUTICALS, INC.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - ALNYLAM PHARMACEUTICALS, INC. (0001178670) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001178670-26-000095 Size: 143 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000095/0001178670-26-000095-index.htm",
+      "accession": "0001178670-26-000095",
+      "ticker": "ALNY",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "1020214",
+      "company": "CERUS CORP",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - CERUS CORP (0001020214) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487160 Size: 153 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020214/000119312526487160/0001193125-26-487160-index.htm",
+      "accession": "0001193125-26-487160",
+      "ticker": "CERS",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "2006986",
+      "company": "Adagio Medical Holdings, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Adagio Medical Holdings, Inc. (0002006986) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134386 Size: 205 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2006986/000110465926134386/0001104659-26-134386-index.htm",
+      "accession": "0001104659-26-134386",
+      "ticker": "ADGM",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "vCLAS Ventricular Ablation System was announced as a 55-patient study, but ClinicalTrials.gov lists an estimated enrollment of 100.",
+        "detail": "quarter of 2026 or the first quarter of 2027, with the range being subject to FDA response time.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "vCLAS Ventricular Ablation System was announced as a 55-patient study, but ClinicalTrials.gov lists an estimated enrollment of 100.",
+        "quarter of 2026 or the first quarter of 2027, with the range being subject to FDA response time."
+      ],
+      "body_excerpt": "vCLAS Ventricular Ablation System was announced as a 55-patient study, but ClinicalTrials.gov lists an estimated enrollment of 100. quarter of 2026 or the first quarter of 2027, with the range being subject to FDA response time.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": false,
+        "has_duration": false,
+        "has_future": false,
+        "item": "7.01",
+        "freshness_checked": true,
+        "has_current_action": false
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "7.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "2038439",
+      "company": "VisionWave Holdings, Inc.",
+      "form": "8-K/A",
+      "filing_date": "2026-12-03",
+      "title": "8-K/A - VisionWave Holdings, Inc. (0002038439) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001731122-26-001513 Size: 267 KB Item 3.03: Material Modifications to Rights of Security Holders Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 3.03: Material Modifications to Rights of Security Holders Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001513/0001731122-26-001513-index.htm",
+      "accession": "0001731122-26-001513",
+      "ticker": "VWAVW",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1892704",
+      "company": "First Breach, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - First Breach, Inc. (0001892704) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055282 Size: 806 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226055282/0001493152-26-055282-index.htm",
+      "accession": "0001493152-26-055282",
+      "ticker": "FBDT",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "Breach is targeting an initial rollout in the first quarter of 2027 and expects to provide further updates on product qualification,",
+        "detail": "MD / December 1, 2026 / First Breach Inc .",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "Breach is targeting an initial rollout in the first quarter of 2027 and expects to provide further updates on product qualification,",
+        "MD / December 1, 2026 / First Breach Inc ."
+      ],
+      "body_excerpt": "Breach is targeting an initial rollout in the first quarter of 2027 and expects to provide further updates on product qualification, MD / December 1, 2026 / First Breach Inc .",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": false,
+        "has_duration": false,
+        "has_future": false,
+        "item": "1.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1/EX-10",
+      "summary_documents": [
+        "EX-99.1",
+        "EX-10"
+      ],
+      "summary_item": "1.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "2045473",
+      "company": "Copley Acquisition Corp",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Copley Acquisition Corp (0002045473) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001829126-26-013086 Size: 265 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2045473/000182912626013086/0001829126-26-013086-index.htm",
+      "accession": "0001829126-26-013086",
+      "ticker": "COPL-WT",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "Hong Kong , December 3, 2026 — Copley Acquisition Corp (NYSE: COPL, the “Company”), a special purpose acquisition company, announced that, as of December 2, 2026, the Company elected to extend the date by which the Company must consummate an initial business combination (the “Deadline Date”) from December 2, 2026, for an additional one month, to January 2, 2027.",
+        "detail": "The Company may elect to further extend the Deadline Date on a monthly basis until November 2, 2027, upon the deposit of an additional $200,000 into the trust account per monthly extension.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "Hong Kong , December 3, 2026 — Copley Acquisition Corp (NYSE: COPL, the “Company”), a special purpose acquisition company, announced that, as of December 2, 2026, the Company elected to extend the date by which the Company must consummate an initial business combination (the “Deadline Date”) from December 2, 2026, for an additional one month, to January 2, 2027.",
+        "The Company may elect to further extend the Deadline Date on a monthly basis until November 2, 2027, upon the deposit of an additional $200,000 into the trust account per monthly extension."
+      ],
+      "body_excerpt": "Hong Kong , December 3, 2026 — Copley Acquisition Corp (NYSE: COPL, the “Company”), a special purpose acquisition company, announced that, as of December 2, 2026, the Company elected to extend the date by which the Company must consummate an initial business combination (the “Deadline Date”) from December 2, 2026, for an additional one month, to January 2, 2027. The Company may elect to further extend the Deadline Date on a monthly basis until November 2, 2027, upon the deposit of an additional $200,000 into the trust account per monthly extension.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": false,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "79282",
+      "company": "BROWN & BROWN, INC.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - BROWN & BROWN, INC. (0000079282) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487151 Size: 158 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526487151/0001193125-26-487151-index.htm",
+      "accession": "0001193125-26-487151",
+      "ticker": "BRO",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1972234",
+      "company": "VenHub Global, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - VenHub Global, Inc. (0001972234) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126506 Size: 189 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "items": "Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1972234/000121390026126506/0001213900-26-126506-index.htm",
+      "accession": "0001213900-26-126506",
+      "ticker": "VHUB",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "90498",
+      "company": "SIMMONS FIRST NATIONAL CORP",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - SIMMONS FIRST NATIONAL CORP (0000090498) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487154 Size: 166 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/90498/000119312526487154/0001193125-26-487154-index.htm",
+      "accession": "0001193125-26-487154",
+      "ticker": "SFNC",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "“Their leadership, guidance and commitment have helped shape Simmons into the company it is today, and we are deeply grateful for their lasting",
+        "detail": "partner of KPMG’s Memphis office, to the Company’s board of directors (Board), as well as the board of directors of the Company’s wholly-owned bank subsidiary, Simmons Bank, each effective as of December 3, 2026.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "“Their leadership, guidance and commitment have helped shape Simmons into the company it is today, and we are deeply grateful for their lasting",
+        "partner of KPMG’s Memphis office, to the Company’s board of directors (Board), as well as the board of directors of the Company’s wholly-owned bank subsidiary, Simmons Bank, each effective as of December 3, 2026."
+      ],
+      "body_excerpt": "“Their leadership, guidance and commitment have helped shape Simmons into the company it is today, and we are deeply grateful for their lasting partner of KPMG’s Memphis office, to the Company’s board of directors (Board), as well as the board of directors of the Company’s wholly-owned bank subsidiary, Simmons Bank, each effective as of December 3, 2026.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": true,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1126956",
+      "company": "SPIRE INC",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - SPIRE INC (0001126956) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487114 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526487114/0001193125-26-487114-index.htm",
+      "accession": "0001193125-26-487114",
+      "ticker": "SRJN",
+      "exchange": "NYSE",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "906553",
+      "company": "BOYD GAMING CORP",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - BOYD GAMING CORP (0000906553) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001437749-26-038841 Size: 163 KB Item 8.01: Other Events",
+      "items": "Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/906553/000143774926038841/0001437749-26-038841-index.htm",
+      "accession": "0001437749-26-038841",
+      "ticker": "BYD",
+      "exchange": "NYSE",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1124524",
+      "company": "Cryoport, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Cryoport, Inc. (0001124524) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134378 Size: 189 KB Item 8.01: Other Events",
+      "items": "Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124524/000110465926134378/0001104659-26-134378-index.htm",
+      "accession": "0001104659-26-134378",
+      "ticker": "CYRX",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1803599",
+      "company": "Concentrix Corp",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Concentrix Corp (0001803599) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001803599-26-000164 Size: 143 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000164/0001803599-26-000164-index.htm",
+      "accession": "0001803599-26-000164",
+      "ticker": "CNXC",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "2046042",
+      "company": "Jefferson Capital, Inc. / DE",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Jefferson Capital, Inc. / DE (0002046042) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134372 Size: 639 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926134372/0001104659-26-134372-index.htm",
+      "accession": "0001104659-26-134372",
+      "ticker": "JCAP",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "Jefferson Capital intends to concurrently purchase from the underwriters 1,000,000 shares of common stock at a per-share purchase price",
+        "detail": "intends to offer for sale in an underwritten secondary offering 6,000,000 shares of Jefferson Capital’s common stock.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "Jefferson Capital intends to concurrently purchase from the underwriters 1,000,000 shares of common stock at a per-share purchase price",
+        "intends to offer for sale in an underwritten secondary offering 6,000,000 shares of Jefferson Capital’s common stock."
+      ],
+      "body_excerpt": "Jefferson Capital intends to concurrently purchase from the underwriters 1,000,000 shares of common stock at a per-share purchase price intends to offer for sale in an underwritten secondary offering 6,000,000 shares of Jefferson Capital’s common stock.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": false,
+        "has_duration": true,
+        "has_future": true,
+        "item": "1.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "1.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1826600",
+      "company": "Montauk Renewables, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Montauk Renewables, Inc. (0001826600) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487067 Size: 141 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526487067/0001193125-26-487067-index.htm",
+      "accession": "0001193125-26-487067",
+      "ticker": "MNTK",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "897077",
+      "company": "ALAMO GROUP INC",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - ALAMO GROUP INC (0000897077) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0000897077-26-000114 Size: 135 KB Item 8.01: Other Events",
+      "items": "Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000114/0000897077-26-000114-index.htm",
+      "accession": "0000897077-26-000114",
+      "ticker": "ALG",
+      "exchange": "NYSE",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1598665",
+      "company": "Heritage Insurance Holdings, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Heritage Insurance Holdings, Inc. (0001598665) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487045 Size: 133 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+      "url": "https://www.sec.gov/Archives/edgar/data/1598665/000119312526487045/0001193125-26-487045-index.htm",
+      "accession": "0001193125-26-487045",
+      "ticker": "HRTG",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "2064953",
+      "company": "Solstice Advanced Materials Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Solstice Advanced Materials Inc. (0002064953) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0002064953-26-000102 Size: 165 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000102/0002064953-26-000102-index.htm",
+      "accession": "0002064953-26-000102",
+      "ticker": "SOLS",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "4, 2026, the Company continues to expect to substantially complete the initial $500 million authorization by the end of the first quarter of 2027.",
+        "detail": "3, 2026 – Solstice Advanced Materials (NASDAQ: SOLS) (“Solstice” or “the Company”), a global leader in high-performance specialty materials, today announced that its Board of Directors has authorized a $1.0 billion increase to the Company’s existing share repurchase program, bringing the total amount authorized for repurchases to $1.5 billion.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "4, 2026, the Company continues to expect to substantially complete the initial $500 million authorization by the end of the first quarter of 2027.",
+        "3, 2026 – Solstice Advanced Materials (NASDAQ: SOLS) (“Solstice” or “the Company”), a global leader in high-performance specialty materials, today announced that its Board of Directors has authorized a $1.0 billion increase to the Company’s existing share repurchase program, bringing the total amount authorized for repurchases to $1.5 billion."
+      ],
+      "body_excerpt": "4, 2026, the Company continues to expect to substantially complete the initial $500 million authorization by the end of the first quarter of 2027. 3, 2026 – Solstice Advanced Materials (NASDAQ: SOLS) (“Solstice” or “the Company”), a global leader in high-performance specialty materials, today announced that its Board of Directors has authorized a $1.0 billion increase to the Company’s existing share repurchase program, bringing the total amount authorized for repurchases to $1.5 billion.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": true,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "785557",
+      "company": "DLH Holdings Corp.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - DLH Holdings Corp. (0000785557) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001628280-26-077131 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026077131/0001628280-26-077131-index.htm",
+      "accession": "0001628280-26-077131",
+      "ticker": "DLHC",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "“While significant work remains, recent contract wins and completed cost scaling initiatives demonstrate progress in positioning DLH for stronger financial performance.",
+        "detail": "The Borrowers shall not permit Liquidity, as of the last day of any fiscal month commencing with the fiscal month ending on November 30, 2026, to be less than $1,000,000.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-10",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "“While significant work remains, recent contract wins and completed cost scaling initiatives demonstrate progress in positioning DLH for stronger financial performance.",
+        "The Borrowers shall not permit Liquidity, as of the last day of any fiscal month commencing with the fiscal month ending on November 30, 2026, to be less than $1,000,000."
+      ],
+      "body_excerpt": "“While significant work remains, recent contract wins and completed cost scaling initiatives demonstrate progress in positioning DLH for stronger financial performance. The Borrowers shall not permit Liquidity, as of the last day of any fiscal month commencing with the fiscal month ending on November 30, 2026, to be less than $1,000,000.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": false,
+        "item": "1.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1/EX-10",
+      "summary_documents": [
+        "EX-99.1",
+        "EX-10"
+      ],
+      "summary_item": "1.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1005731",
+      "company": "IDT CORP",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - IDT CORP (0001005731) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001437749-26-038838 Size: 2 MB Item 2.02: Results of Operations and Financial Condition Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 2.02: Results of Operations and Financial Condition Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/0001437749-26-038838-index.htm",
+      "accession": "0001437749-26-038838",
+      "ticker": "IDT",
+      "exchange": "NYSE",
+      "structured_summary": {
+        "event": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges.",
+        "detail": "IDT’s Board of Directors has declared a quarterly cash dividend of $0.07 per share of IDT Class A and Class B common stock payable on December 23, 2026, to stockholders of record as of December 14, 2026.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges.",
+        "IDT’s Board of Directors has declared a quarterly cash dividend of $0.07 per share of IDT Class A and Class B common stock payable on December 23, 2026, to stockholders of record as of December 14, 2026."
+      ],
+      "body_excerpt": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges. IDT’s Board of Directors has declared a quarterly cash dividend of $0.07 per share of IDT Class A and Class B common stock payable on December 23, 2026, to stockholders of record as of December 14, 2026.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": true,
+        "item": "2.02",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1/EX-99",
+      "summary_documents": [
+        "EX-99.1",
+        "EX-99"
+      ],
+      "summary_item": "2.02",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "874716",
+      "company": "IDEXX LABORATORIES INC /DE",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - IDEXX LABORATORIES INC /DE (0000874716) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0000874716-26-000154 Size: 336 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/0000874716-26-000154-index.htm",
+      "accession": "0000874716-26-000154",
+      "ticker": "IDXX",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "Repurchases may be made at management’s discretion from time to time in the open market (including through Rule 10b5-1 plans) or in negotiated transactions.",
+        "detail": "These shares are in addition to the approximately 2.23 million shares remaining under the Company’s ongoing share repurchase program as of December 1, 2026, pursuant to previous Board authorizations.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "Repurchases may be made at management’s discretion from time to time in the open market (including through Rule 10b5-1 plans) or in negotiated transactions.",
+        "These shares are in addition to the approximately 2.23 million shares remaining under the Company’s ongoing share repurchase program as of December 1, 2026, pursuant to previous Board authorizations."
+      ],
+      "body_excerpt": "Repurchases may be made at management’s discretion from time to time in the open market (including through Rule 10b5-1 plans) or in negotiated transactions. These shares are in addition to the approximately 2.23 million shares remaining under the Company’s ongoing share repurchase program as of December 1, 2026, pursuant to previous Board authorizations.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": true,
+        "item": "8.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "8.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1703644",
+      "company": "Granite Point Mortgage Trust Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Granite Point Mortgage Trust Inc. (0001703644) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001703644-26-000046 Size: 195 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "items": "Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1703644/000170364426000046/0001703644-26-000046-index.htm",
+      "accession": "0001703644-26-000046",
+      "ticker": "GPMT-PA",
+      "exchange": "NYSE",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1329606",
+      "company": "Clean Energy Technologies, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Clean Energy Technologies, Inc. (0001329606) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055271 Size: 206 KB Item 7.01: Regulation FD Disclosure",
+      "items": "Item 7.01: Regulation FD Disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226055271/0001493152-26-055271-index.htm",
+      "accession": "0001493152-26-055271",
+      "ticker": "CETY",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1515673",
+      "company": "Ultragenyx Pharmaceutical Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Ultragenyx Pharmaceutical Inc. (0001515673) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487035 Size: 149 KB Item 8.01: Other Events",
+      "items": "Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526487035/0001193125-26-487035-index.htm",
+      "accession": "0001193125-26-487035",
+      "ticker": "RARE",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "1818382",
+      "company": "Humacyte, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Humacyte, Inc. (0001818382) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134363 Size: 762 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818382/000110465926134363/0001104659-26-134363-index.htm",
+      "accession": "0001104659-26-134363",
+      "ticker": "HUMA",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "of North Carolina (the “Court”) issued an order (the “Preliminary Approval Order”) granting preliminary approval",
+        "detail": "Awards for the Plaintiffs, in the amount of $750,000, subject to the approval of the Court.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "of North Carolina (the “Court”) issued an order (the “Preliminary Approval Order”) granting preliminary approval",
+        "Awards for the Plaintiffs, in the amount of $750,000, subject to the approval of the Court."
+      ],
+      "body_excerpt": "of North Carolina (the “Court”) issued an order (the “Preliminary Approval Order”) granting preliminary approval Awards for the Plaintiffs, in the amount of $750,000, subject to the approval of the Court.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": true,
+        "has_date": true,
+        "has_duration": false,
+        "has_future": false,
+        "item": "7.01",
+        "freshness_checked": true,
+        "has_current_action": true
+      },
+      "summary_source": "EX-99.1/EX-99",
+      "summary_documents": [
+        "EX-99.1",
+        "EX-99"
+      ],
+      "summary_item": "7.01",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1607962",
+      "company": "Lifeward Ltd.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Lifeward Ltd. (0001607962) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001178913-26-005483 Size: 257 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1607962/000117891326005483/0001178913-26-005483-index.htm",
+      "accession": "0001178913-26-005483",
+      "ticker": "LFWD",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "1059142",
+      "company": "Greystone Housing Impact Investors LP",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Greystone Housing Impact Investors LP (0001059142) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-487030 Size: 207 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059142/000119312526487030/0001193125-26-487030-index.htm",
+      "accession": "0001193125-26-487030",
+      "ticker": "GHI",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1851484",
+      "company": "CITIUS ONCOLOGY, INC.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126483 Size: 236 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
+      "accession": "0001213900-26-126483",
+      "ticker": "CTOR",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "the fact that they use words such as “will,” “anticipate,” “estimate,” “expect,” “plan,”",
+        "detail": "one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "the fact that they use words such as “will,” “anticipate,” “estimate,” “expect,” “plan,”",
+        "one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026."
+      ],
+      "body_excerpt": "the fact that they use words such as “will,” “anticipate,” “estimate,” “expect,” “plan,” one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": true,
+        "has_future": true,
+        "item": "2.02",
+        "freshness_checked": true,
+        "has_current_action": false
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "2.02",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1506251",
+      "company": "Citius Pharmaceuticals, Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126487 Size: 223 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/0001213900-26-126487-index.htm",
+      "accession": "0001213900-26-126487",
+      "ticker": "CTXR",
+      "exchange": "NASDAQ",
+      "structured_summary": {
+        "event": "the fact that they use words such as “will,” “anticipate,” “estimate,” “expect,” “plan,”",
+        "detail": "one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026.",
+        "event_source": "EX-99.1",
+        "detail_source": "EX-99.1",
+        "quality": "high"
+      },
+      "investor_summary_sentences": [
+        "the fact that they use words such as “will,” “anticipate,” “estimate,” “expect,” “plan,”",
+        "one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026."
+      ],
+      "body_excerpt": "the fact that they use words such as “will,” “anticipate,” “estimate,” “expect,” “plan,” one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026.",
+      "summary_quality": "high",
+      "summary_flags": {
+        "has_amount_or_percent": false,
+        "has_date": true,
+        "has_duration": true,
+        "has_future": true,
+        "item": "2.02",
+        "freshness_checked": true,
+        "has_current_action": false
+      },
+      "summary_source": "EX-99.1",
+      "summary_documents": [
+        "EX-99.1"
+      ],
+      "summary_item": "2.02",
+      "summary_filing_date": "2026-12-03",
+      "summary_freshness_version": "0.2.17"
+    },
+    {
+      "cik": "1066923",
+      "company": "Future FinTech Group Inc.",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - Future FinTech Group Inc. (0001066923) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126486 Size: 190 KB Item 2.01: Completion of Acquisition or Disposition of Assets Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits",
+      "items": "Item 2.01: Completion of Acquisition or Disposition of Assets Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/0001213900-26-126486-index.htm",
+      "accession": "0001213900-26-126486",
+      "ticker": "FTFT",
+      "exchange": "NASDAQ",
+      "summary_quality": "low"
+    },
+    {
+      "cik": "733590",
+      "company": "TRANSCONTINENTAL REALTY INVESTORS INC",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "title": "8-K - TRANSCONTINENTAL REALTY INVESTORS INC (0000733590) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001628280-26-077125 Size: 141 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 3.02: Unregistered Sales of Equity Securities",
+      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 3.02: Unregistered Sales of Equity Securities",
+      "url": "https://www.sec.gov/Archives/edgar/data/733590/000162828026077125/0001628280-26-077125-index.htm",
+      "accession": "0001628280-26-077125",
+      "ticker": "TCI",
+      "exchange": "NYSE",
+      "summary_quality": "low"
+    },
     {
       "cik": "945394",
       "company": "Service Properties Trust",
@@ -293,36 +1544,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926134335/0001104659-26-134335-index.htm",
       "accession": "0001104659-26-134335",
       "ticker": "RWTS",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "Series A are payable on January 15, 2027, to stockholders of record on January 1, 2027.",
-        "detail": "stock dividend is payable on December 31, 2026, to stockholders of record on December 24, 2026.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Series A are payable on January 15, 2027, to stockholders of record on January 1, 2027.",
-        "stock dividend is payable on December 31, 2026, to stockholders of record on December 24, 2026."
-      ],
-      "body_excerpt": "Series A are payable on January 15, 2027, to stockholders of record on January 1, 2027. stock dividend is payable on December 31, 2026, to stockholders of record on December 24, 2026.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "7.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "7.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1680581",
@@ -348,8 +1570,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2028935/000121390026126467/0001213900-26-126467-index.htm",
       "accession": "0001213900-26-126467",
       "ticker": "FACTW",
-      "exchange": "NASDAQ",
-      "summary_quality": "low"
+      "exchange": "NASDAQ"
     },
     {
       "cik": "10048",
@@ -362,8 +1583,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/10048/000114036126046825/0001140361-26-046825-index.htm",
       "accession": "0001140361-26-046825",
       "ticker": "BRN",
-      "exchange": "NYSE",
-      "summary_quality": "low"
+      "exchange": "NYSE"
     },
     {
       "cik": "1318008",
@@ -376,36 +1596,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
       "accession": "0001171843-26-007891",
       "ticker": "ZUMZ",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "Total comparable sales for the 31-day period ending December 1, 2026, decreased 10.6% from the comparable period in the prior year.",
-        "detail": "The first 9 months of 2026 benefitted from tariff refunds recorded worth $3.4 million which increased diluted earnings per share by $0.16 per share.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Total comparable sales for the 31-day period ending December 1, 2026, decreased 10.6% from the comparable period in the prior year.",
-        "The first 9 months of 2026 benefitted from tariff refunds recorded worth $3.4 million which increased diluted earnings per share by $0.16 per share."
-      ],
-      "body_excerpt": "Total comparable sales for the 31-day period ending December 1, 2026, decreased 10.6% from the comparable period in the prior year. The first 9 months of 2026 benefitted from tariff refunds recorded worth $3.4 million which increased diluted earnings per share by $0.16 per share.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": true,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NASDAQ"
     },
     {
       "cik": "16875",
@@ -418,36 +1609,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/16875/000119312526486985/0001193125-26-486985-index.htm",
       "accession": "0001193125-26-486985",
       "ticker": "CP",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "intergovernmental agreement entered into in connection with Sections 1471 through 1474 of the Code.",
-        "detail": "$150,000,000 and an amount equal to 2% of",
-        "event_source": "EX-10",
-        "detail_source": "EX-10",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "intergovernmental agreement entered into in connection with Sections 1471 through 1474 of the Code.",
-        "$150,000,000 and an amount equal to 2% of"
-      ],
-      "body_excerpt": "intergovernmental agreement entered into in connection with Sections 1471 through 1474 of the Code. $150,000,000 and an amount equal to 2% of",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "1.01",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-10",
-      "summary_documents": [
-        "EX-10"
-      ],
-      "summary_item": "1.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1328792",
@@ -460,36 +1622,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/0001104659-26-134332-index.htm",
       "accession": "0001104659-26-134332",
       "ticker": "TPCS",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "of the year, we are targeting double-digit growth in revenue and EBITDA as we continue to execute on the strategic customer and project",
-        "detail": "we are revising our full year fiscal 2027 guidance to revenue of $34.0M to $35.0M and EBITDA of $1.8M to $2.2M.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "of the year, we are targeting double-digit growth in revenue and EBITDA as we continue to execute on the strategic customer and project",
-        "we are revising our full year fiscal 2027 guidance to revenue of $34.0M to $35.0M and EBITDA of $1.8M to $2.2M."
-      ],
-      "body_excerpt": "of the year, we are targeting double-digit growth in revenue and EBITDA as we continue to execute on the strategic customer and project we are revising our full year fiscal 2027 guidance to revenue of $34.0M to $35.0M and EBITDA of $1.8M to $2.2M.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NASDAQ"
     },
     {
       "cik": "1734722",
@@ -502,36 +1635,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/0001734722-26-000053-index.htm",
       "accession": "0001734722-26-000053",
       "ticker": "PATH",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "Statements we make in this press release may include statements which are not historical facts and are considered forward-looking within the meaning of the Private Securities Litigation Reform Act of 1995, which are usually identified by the use of words such as “anticipate,” “believe,” “contemplate,” “continue,” “could,” “estimate,” “expect,” “intend,” “may,” “outlook,” “plan,” “possible,” “potential,” “predict,” “project,” “seek,” “should,” “target,” “will,” “would,” and variations of such words or similar expressions, including the negatives of the...",
-        "detail": "Revenue of $461 million increased 12 percent year-over-year",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Statements we make in this press release may include statements which are not historical facts and are considered forward-looking within the meaning of the Private Securities Litigation Reform Act of 1995, which are usually identified by the use of words such as “anticipate,” “believe,” “contemplate,” “continue,” “could,” “estimate,” “expect,” “intend,” “may,” “outlook,” “plan,” “possible,” “potential,” “predict,” “project,” “seek,” “should,” “target,” “will,” “would,” and variations of such words or similar expressions, including the negatives of the...",
-        "Revenue of $461 million increased 12 percent year-over-year"
-      ],
-      "body_excerpt": "Statements we make in this press release may include statements which are not historical facts and are considered forward-looking within the meaning of the Private Securities Litigation Reform Act of 1995, which are usually identified by the use of words such as “anticipate,” “believe,” “contemplate,” “continue,” “could,” “estimate,” “expect,” “intend,” “may,” “outlook,” “plan,” “possible,” “potential,” “predict,” “project,” “seek,” “should,” “target,” “will,” “would,” and variations of such words or similar expressions, including the negatives of the... Revenue of $461 million increased 12 percent year-over-year",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1177648",
@@ -557,37 +1661,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/0001583708-26-000062-index.htm",
       "accession": "0001583708-26-000062",
       "ticker": "S",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "We will host a live audio webcast for analysts and investors to discuss our earnings results for the third quarter of fiscal year 2027 and outlook for the fourth quarter of fiscal year 2027 and full fiscal year 2027 today, December 3, 2026, at 2:00 p.m.",
-        "detail": "Annualized recurring revenue (ARR) grew 21% to $1,276.1 million as of October 31, 2026.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "We will host a live audio webcast for analysts and investors to discuss our earnings results for the third quarter of fiscal year 2027 and outlook for the fourth quarter of fiscal year 2027 and full fiscal year 2027 today, December 3, 2026, at 2:00 p.m.",
-        "Annualized recurring revenue (ARR) grew 21% to $1,276.1 million as of October 31, 2026."
-      ],
-      "body_excerpt": "We will host a live audio webcast for analysts and investors to discuss our earnings results for the third quarter of fiscal year 2027 and outlook for the fourth quarter of fiscal year 2027 and full fiscal year 2027 today, December 3, 2026, at 2:00 p.m. Annualized recurring revenue (ARR) grew 21% to $1,276.1 million as of October 31, 2026.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": true,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1/EX-99",
-      "summary_documents": [
-        "EX-99.1",
-        "EX-99"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1642896",
@@ -600,36 +1674,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
       "accession": "0001628280-26-077098",
       "ticker": "IOT",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "(1) Currency impact to revenue guidance is expected to be a $2 million negative impact for Q4 FY2027 and a $7 million positive impact for FY2027.",
-        "detail": "Q3 revenue of $541.2 million, representing 30% year-over-year growth in both actual and constant currency",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "(1) Currency impact to revenue guidance is expected to be a $2 million negative impact for Q4 FY2027 and a $7 million positive impact for FY2027.",
-        "Q3 revenue of $541.2 million, representing 30% year-over-year growth in both actual and constant currency"
-      ],
-      "body_excerpt": "(1) Currency impact to revenue guidance is expected to be a $2 million negative impact for Q4 FY2027 and a $7 million positive impact for FY2027. Q3 revenue of $541.2 million, representing 30% year-over-year growth in both actual and constant currency",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1834376",
@@ -668,36 +1713,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/0001528396-26-000080-index.htm",
       "accession": "0001528396-26-000080",
       "ticker": "GWRE",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "Based on that timing, Guidewire’s preliminary estimate is that the acquisition will increase fiscal year 2027 ending ARR by approximately $85 million and total revenue by approximately $50 million, decrease non-GAAP operating income by approximately $15 million, and increase operating cash flow by approximately $10 million, in each case relative to the standalone outlook above.",
-        "detail": "During the three months ended October 31, 2026, the recurring license and support or subscription contract value recognized as services revenue was $2.8 million.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Based on that timing, Guidewire’s preliminary estimate is that the acquisition will increase fiscal year 2027 ending ARR by approximately $85 million and total revenue by approximately $50 million, decrease non-GAAP operating income by approximately $15 million, and increase operating cash flow by approximately $10 million, in each case relative to the standalone outlook above.",
-        "During the three months ended October 31, 2026, the recurring license and support or subscription contract value recognized as services revenue was $2.8 million."
-      ],
-      "body_excerpt": "Based on that timing, Guidewire’s preliminary estimate is that the acquisition will increase fiscal year 2027 ending ARR by approximately $85 million and total revenue by approximately $50 million, decrease non-GAAP operating income by approximately $15 million, and increase operating cash flow by approximately $10 million, in each case relative to the standalone outlook above. During the three months ended October 31, 2026, the recurring license and support or subscription contract value recognized as services revenue was $2.8 million.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1483386",
@@ -710,36 +1726,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1483386/000199937126026924/0001999371-26-026924-index.htm",
       "accession": "0001999371-26-026924",
       "ticker": "GLTR",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "the market close on December 17, 2026 (the “Record Date”), payable after market close on December 18, 2026.",
-        "detail": "PRESS RELEASE DATED DECEMBER 3, 2026",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "the market close on December 17, 2026 (the “Record Date”), payable after market close on December 18, 2026.",
-        "PRESS RELEASE DATED DECEMBER 3, 2026"
-      ],
-      "body_excerpt": "the market close on December 17, 2026 (the “Record Date”), payable after market close on December 18, 2026. PRESS RELEASE DATED DECEMBER 3, 2026",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": false,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "8.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "8.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1420565",
@@ -752,36 +1739,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312526486965/0001193125-26-486965-index.htm",
       "accession": "0001193125-26-486965",
       "ticker": "RNTX",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "first quarter of 2028 First indication for LTI-03 has blockbuster potential targeting a global idiopathic pulmonary fibrosis market projected at $8.7 billion by 2034¹ Currently enrolling patients in the Phase 2 RENEW trial of LTI-03 in IPF.",
-        "detail": "2027 Expect to report topline data from the Phase 2 RENEW trial Well capitalized through key milestones: Cash, cash equivalents and marketable securities were $36.5 million as of September 30, 2026.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "first quarter of 2028 First indication for LTI-03 has blockbuster potential targeting a global idiopathic pulmonary fibrosis market projected at $8.7 billion by 2034¹ Currently enrolling patients in the Phase 2 RENEW trial of LTI-03 in IPF.",
-        "2027 Expect to report topline data from the Phase 2 RENEW trial Well capitalized through key milestones: Cash, cash equivalents and marketable securities were $36.5 million as of September 30, 2026."
-      ],
-      "body_excerpt": "first quarter of 2028 First indication for LTI-03 has blockbuster potential targeting a global idiopathic pulmonary fibrosis market projected at $8.7 billion by 2034¹ Currently enrolling patients in the Phase 2 RENEW trial of LTI-03 in IPF. 2027 Expect to report topline data from the Phase 2 RENEW trial Well capitalized through key milestones: Cash, cash equivalents and marketable securities were $36.5 million as of September 30, 2026.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": true,
-        "item": "7.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "7.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NASDAQ"
     },
     {
       "cik": "816956",
@@ -807,36 +1765,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/717954/000119312526486962/0001193125-26-486962-index.htm",
       "accession": "0001193125-26-486962",
       "ticker": "UNF",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "the Private Securities Litigation Reform Act of 1995 and may be identified by words such as “guidance,” “outlook,” “estimates,” “anticipates,” “projects,” “plans,”",
-        "detail": "10-K for the fiscal year ended August 29, 2026, filed with the SEC on October 28, 2026 and the other factors described under Part I, Item 1A.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "the Private Securities Litigation Reform Act of 1995 and may be identified by words such as “guidance,” “outlook,” “estimates,” “anticipates,” “projects,” “plans,”",
-        "10-K for the fiscal year ended August 29, 2026, filed with the SEC on October 28, 2026 and the other factors described under Part I, Item 1A."
-      ],
-      "body_excerpt": "the Private Securities Litigation Reform Act of 1995 and may be identified by words such as “guidance,” “outlook,” “estimates,” “anticipates,” “projects,” “plans,” 10-K for the fiscal year ended August 29, 2026, filed with the SEC on October 28, 2026 and the other factors described under Part I, Item 1A.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": false,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": true,
-        "item": "7.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "7.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "723254",
@@ -875,36 +1804,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1880438/000119312526486959/0001193125-26-486959-index.htm",
       "accession": "0001193125-26-486959",
       "ticker": "ANTX",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "(Nasdaq: ANTX), a clinical stage biopharmaceutical company focused on the discovery and development of novel small-molecule therapeutics derived from its boron chemistry platform, today announced the pricing of an underwritten offering of 6,042,887 shares of its common stock and, in lieu of common stock to certain investors, pre-funded warrants to purchase 1,754,388 shares of common stock.",
-        "detail": "The gross proceeds from the offering to AN2 are expected to be approximately $40 million, before deducting underwriting discounts and commissions and other offering expenses.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "(Nasdaq: ANTX), a clinical stage biopharmaceutical company focused on the discovery and development of novel small-molecule therapeutics derived from its boron chemistry platform, today announced the pricing of an underwritten offering of 6,042,887 shares of its common stock and, in lieu of common stock to certain investors, pre-funded warrants to purchase 1,754,388 shares of common stock.",
-        "The gross proceeds from the offering to AN2 are expected to be approximately $40 million, before deducting underwriting discounts and commissions and other offering expenses."
-      ],
-      "body_excerpt": "(Nasdaq: ANTX), a clinical stage biopharmaceutical company focused on the discovery and development of novel small-molecule therapeutics derived from its boron chemistry platform, today announced the pricing of an underwritten offering of 6,042,887 shares of its common stock and, in lieu of common stock to certain investors, pre-funded warrants to purchase 1,754,388 shares of common stock. The gross proceeds from the offering to AN2 are expected to be approximately $40 million, before deducting underwriting discounts and commissions and other offering expenses.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": true,
-        "item": "8.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "8.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NASDAQ"
     },
     {
       "cik": "1777393",
@@ -917,36 +1817,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/0001628280-26-077081-index.htm",
       "accession": "0001628280-26-077081",
       "ticker": "CHPT",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million.",
-        "detail": "Revenue grew 14% year-over-year to $121 million, above the guidance range",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million.",
-        "Revenue grew 14% year-over-year to $121 million, above the guidance range"
-      ],
-      "body_excerpt": "For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million. Revenue grew 14% year-over-year to $121 million, above the guidance range",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": true,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "80172",
@@ -972,36 +1843,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/0001104659-26-134325-index.htm",
       "accession": "0001104659-26-134325",
       "ticker": "ULTA",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "As of October 31, 2026, $644.3 million remained available under the current $3.0 billion share repurchase program announced in October 2024, which is expected to be completed at the end of fiscal 2026.",
-        "detail": "● Diluted EPS increased 14.8% to $5.90",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "As of October 31, 2026, $644.3 million remained available under the current $3.0 billion share repurchase program announced in October 2024, which is expected to be completed at the end of fiscal 2026.",
-        "● Diluted EPS increased 14.8% to $5.90"
-      ],
-      "body_excerpt": "As of October 31, 2026, $644.3 million remained available under the current $3.0 billion share repurchase program announced in October 2024, which is expected to be completed at the end of fiscal 2026. ● Diluted EPS increased 14.8% to $5.90",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NASDAQ"
     },
     {
       "cik": "1792781",
@@ -1014,36 +1856,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1792781/000179278126000045/0001792781-26-000045-index.htm",
       "accession": "0001792781-26-000045",
       "ticker": "CURV",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "We remain focused on execution and based on our recent trends in October and November, we expect to deliver positive comparable sales growth in the fourth quarter.”",
-        "detail": "Net sales decreased 6.6% to $219.7 million compared to $235.2 million for the third quarter of last year.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "We remain focused on execution and based on our recent trends in October and November, we expect to deliver positive comparable sales growth in the fourth quarter.”",
-        "Net sales decreased 6.6% to $219.7 million compared to $235.2 million for the third quarter of last year."
-      ],
-      "body_excerpt": "We remain focused on execution and based on our recent trends in October and November, we expect to deliver positive comparable sales growth in the fourth quarter.” Net sales decreased 6.6% to $219.7 million compared to $235.2 million for the third quarter of last year.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": true,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1568100",
@@ -1056,36 +1869,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000049/0001568100-26-000049-index.htm",
       "accession": "0001568100-26-000049",
       "ticker": "PD",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "Effective December 1, 2026, Zach Nelson, a longtime Board member, was appointed independent Board Chair, following the planned leadership transition announced in May 2026, and Jennifer Tejada, who served as Executive Chair through the transition, continues to serve on the PagerDuty Board of Directors.",
-        "detail": "Revenue was $126.0 million, an increase of 1.2% year over year.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Effective December 1, 2026, Zach Nelson, a longtime Board member, was appointed independent Board Chair, following the planned leadership transition announced in May 2026, and Jennifer Tejada, who served as Executive Chair through the transition, continues to serve on the PagerDuty Board of Directors.",
-        "Revenue was $126.0 million, an increase of 1.2% year over year."
-      ],
-      "body_excerpt": "Effective December 1, 2026, Zach Nelson, a longtime Board member, was appointed independent Board Chair, following the planned leadership transition announced in May 2026, and Jennifer Tejada, who served as Executive Chair through the transition, continues to serve on the PagerDuty Board of Directors. Revenue was $126.0 million, an increase of 1.2% year over year.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
+      "exchange": "NYSE"
     },
     {
       "cik": "1819133",
@@ -1101,817 +1885,160 @@
       "exchange": "NASDAQ"
     },
     {
-      "cik": "1157647",
-      "company": "Western New England Bancorp, Inc.",
-      "form": "8-K",
+      "cik": "1943444",
+      "company": "Tungray Technologies Inc",
+      "form": "6-K",
       "filing_date": "2026-12-03",
-      "title": "8-K - Western New England Bancorp, Inc. (0001157647) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001999371-26-026920 Size: 184 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1157647/000199937126026920/0001999371-26-026920-index.htm",
-      "accession": "0001999371-26-026920",
-      "ticker": "WNEB",
-      "exchange": "NASDAQ",
-      "summary_quality": "low"
-    },
-    {
-      "cik": "1261333",
-      "company": "DOCUSIGN, INC.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - DOCUSIGN, INC. (0001261333) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001261333-26-000108 Size: 558 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/0001261333-26-000108-index.htm",
-      "accession": "0001261333-26-000108",
-      "ticker": "DOCU",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "The company currently expects the following guidance:",
-        "detail": "[1] Excluding the impact of foreign currency exchange rates on year-over-year guided revenue growth, revenue guidance range would be approximately 0.5% points lower for the quarter ending January 31, 2027 and 1.1% points lower for the fiscal year ending January 31, 2027.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "The company currently expects the following guidance:",
-        "[1] Excluding the impact of foreign currency exchange rates on year-over-year guided revenue growth, revenue guidance range would be approximately 0.5% points lower for the quarter ending January 31, 2027 and 1.1% points lower for the fiscal year ending January 31, 2027."
-      ],
-      "body_excerpt": "The company currently expects the following guidance: [1] Excluding the impact of foreign currency exchange rates on year-over-year guided revenue growth, revenue guidance range would be approximately 0.5% points lower for the quarter ending January 31, 2027 and 1.1% points lower for the fiscal year ending January 31, 2027.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1703956",
-      "company": "Concrete Pumping Holdings, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Concrete Pumping Holdings, Inc. (0001703956) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001437749-26-038822 Size: 178 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1703956/000143774926038822/0001437749-26-038822-index.htm",
-      "accession": "0001437749-26-038822",
-      "ticker": "BBCP",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "The dividend will be paid on January 4, 2027 to stockholders of record as of December 18, 2026.",
-        "detail": "and U.K., announced today that its board of directors has declared a regular quarterly cash dividend of $0.13 per share.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "The dividend will be paid on January 4, 2027 to stockholders of record as of December 18, 2026.",
-        "and U.K., announced today that its board of directors has declared a regular quarterly cash dividend of $0.13 per share."
-      ],
-      "body_excerpt": "The dividend will be paid on January 4, 2027 to stockholders of record as of December 18, 2026. and U.K., announced today that its board of directors has declared a regular quarterly cash dividend of $0.13 per share.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "8.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "8.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1638826",
-      "company": "ServiceTitan, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - ServiceTitan, Inc. (0001638826) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001638826-26-000122 Size: 640 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/0001638826-26-000122-index.htm",
-      "accession": "0001638826-26-000122",
-      "ticker": "TTAN",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "Investors should note that the use of intangible assets contributed to our revenues earned during the periods presented and will contribute to our future period revenues as well.",
-        "detail": "Platform revenue $289.2 $239.6",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Investors should note that the use of intangible assets contributed to our revenues earned during the periods presented and will contribute to our future period revenues as well.",
-        "Platform revenue $289.2 $239.6"
-      ],
-      "body_excerpt": "Investors should note that the use of intangible assets contributed to our revenues earned during the periods presented and will contribute to our future period revenues as well. Platform revenue $289.2 $239.6",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1524566",
-      "company": "WEALTHFRONT CORP",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - WEALTHFRONT CORP (0001524566) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001628280-26-077077 Size: 3 MB Item 2.02: Results of Operations and Financial Condition Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/0001628280-26-077077-index.htm",
-      "accession": "0001628280-26-077077",
-      "ticker": "WLTH",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "Quarterly total revenue of $94.0 million increased 1% year-over-year, primarily due to an 8% year-over-year increase in Total Platform Assets to $100.7 billion.",
-        "detail": "Cash management revenue $ 62.8 $ 68.8",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Quarterly total revenue of $94.0 million increased 1% year-over-year, primarily due to an 8% year-over-year increase in Total Platform Assets to $100.7 billion.",
-        "Cash management revenue $ 62.8 $ 68.8"
-      ],
-      "body_excerpt": "Quarterly total revenue of $94.0 million increased 1% year-over-year, primarily due to an 8% year-over-year increase in Total Platform Assets to $100.7 billion. Cash management revenue $ 62.8 $ 68.8",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1/EX-99",
-      "summary_documents": [
-        "EX-99.1",
-        "EX-99"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1166003",
-      "company": "XPO, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - XPO, Inc. (0001166003) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134321 Size: 219 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000110465926134321/0001104659-26-134321-index.htm",
-      "accession": "0001104659-26-134321",
-      "ticker": "XPO",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "by these cautionary statements and there can be no assurance that the actual results or developments anticipated by us will be realized",
-        "detail": "",
-        "event_source": "EX-99.1",
-        "detail_source": "",
-        "quality": "medium"
-      },
-      "investor_summary_sentences": [
-        "by these cautionary statements and there can be no assurance that the actual results or developments anticipated by us will be realized"
-      ],
-      "body_excerpt": "by these cautionary statements and there can be no assurance that the actual results or developments anticipated by us will be realized",
-      "summary_quality": "medium",
-      "summary_flags": {
-        "has_amount_or_percent": false,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": true,
-        "item": "7.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "7.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1497645",
-      "company": "Summit Hotel Properties, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Summit Hotel Properties, Inc. (0001497645) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134318 Size: 591 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1497645/000110465926134318/0001104659-26-134318-index.htm",
-      "accession": "0001104659-26-134318",
-      "ticker": "INN-PF",
-      "exchange": "NYSE",
-      "summary_quality": "low"
-    },
-    {
-      "cik": "100591",
-      "company": "ARGAN INC",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - ARGAN INC (0000100591) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134320 Size: 512 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/0001104659-26-134320-index.htm",
-      "accession": "0001104659-26-134320",
-      "ticker": "AGX",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "Consolidated revenues for the nine months ended October 31, 2026, were $1.09 billion, an increase of $405.3 milli on, or 59.4%, from consolidated revenues of $682.6 million reported for the comparable prior",
-        "detail": "Selling, general and administrative expenses were $15.8 million and $14.3 million for the three months ended October 31, 2026 and 2025, respectively, and represented 3.8% and 5.7% of corresponding consolidated revenues, respectively.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Consolidated revenues for the nine months ended October 31, 2026, were $1.09 billion, an increase of $405.3 milli on, or 59.4%, from consolidated revenues of $682.6 million reported for the comparable prior",
-        "Selling, general and administrative expenses were $15.8 million and $14.3 million for the three months ended October 31, 2026 and 2025, respectively, and represented 3.8% and 5.7% of corresponding consolidated revenues, respectively."
-      ],
-      "body_excerpt": "Consolidated revenues for the nine months ended October 31, 2026, were $1.09 billion, an increase of $405.3 milli on, or 59.4%, from consolidated revenues of $682.6 million reported for the comparable prior Selling, general and administrative expenses were $15.8 million and $14.3 million for the three months ended October 31, 2026 and 2025, respectively, and represented 3.8% and 5.7% of corresponding consolidated revenues, respectively.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1534133",
-      "company": "CalciMedica, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - CalciMedica, Inc. (0001534133) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-486947 Size: 153 KB Item 8.01: Other Events",
-      "items": "Item 8.01: Other Events",
-      "url": "https://www.sec.gov/Archives/edgar/data/1534133/000119312526486947/0001193125-26-486947-index.htm",
-      "accession": "0001193125-26-486947",
-      "ticker": "CALC",
-      "exchange": "NASDAQ",
-      "summary_quality": "low"
-    },
-    {
-      "cik": "2093524",
-      "company": "Aperture AC",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Aperture AC (0002093524) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126435 Size: 335 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/2093524/000121390026126435/0001213900-26-126435-index.htm",
-      "accession": "0001213900-26-126435",
-      "ticker": "APURR",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "PROMISSORY NOTE, DATED AS OF NOVEMBER 29, 2026, ISSUED BY APERTURE AC TO ATLANTIC HPC GROUP INC",
-        "detail": "Principal Amount: Up to $1,000,000",
-        "event_source": "EX-10",
-        "detail_source": "EX-10",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "PROMISSORY NOTE, DATED AS OF NOVEMBER 29, 2026, ISSUED BY APERTURE AC TO ATLANTIC HPC GROUP INC",
-        "Principal Amount: Up to $1,000,000"
-      ],
-      "body_excerpt": "PROMISSORY NOTE, DATED AS OF NOVEMBER 29, 2026, ISSUED BY APERTURE AC TO ATLANTIC HPC GROUP INC Principal Amount: Up to $1,000,000",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "1.01",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-10",
-      "summary_documents": [
-        "EX-10"
-      ],
-      "summary_item": "1.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1393052",
-      "company": "VEEVA SYSTEMS INC",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - VEEVA SYSTEMS INC (0001393052) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001393052-26-000046 Size: 626 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/0001393052-26-000046-index.htm",
-      "accession": "0001393052-26-000046",
-      "ticker": "VEEV",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "Investors should note that the use of intangible assets contributed to Veeva’s revenues earned during the periods presented and will contribute to Veeva’s future period revenues as well.",
-        "detail": "Total Revenues of $953.4M, up 18% Year Over Year",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Investors should note that the use of intangible assets contributed to Veeva’s revenues earned during the periods presented and will contribute to Veeva’s future period revenues as well.",
-        "Total Revenues of $953.4M, up 18% Year Over Year"
-      ],
-      "body_excerpt": "Investors should note that the use of intangible assets contributed to Veeva’s revenues earned during the periods presented and will contribute to Veeva’s future period revenues as well. Total Revenues of $953.4M, up 18% Year Over Year",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": false
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "799850",
-      "company": "AMERICAS CARMART INC",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - AMERICAS CARMART INC (0000799850) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001171843-26-007890 Size: 2 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/0001171843-26-007890-index.htm",
-      "accession": "0001171843-26-007890",
-      "ticker": "CRMT",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "Credit Agreement, ACM also issued the Prepetition Agent and certain of its affiliates warrants to purchase up to 937,487 shares of ACM’s",
-        "detail": "The Stalking Horse Purchase Agreement includes total consideration of $370 million",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Credit Agreement, ACM also issued the Prepetition Agent and certain of its affiliates warrants to purchase up to 937,487 shares of ACM’s",
-        "The Stalking Horse Purchase Agreement includes total consideration of $370 million"
-      ],
-      "body_excerpt": "Credit Agreement, ACM also issued the Prepetition Agent and certain of its affiliates warrants to purchase up to 937,487 shares of ACM’s The Stalking Horse Purchase Agreement includes total consideration of $370 million",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "1.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1/EX-10",
-      "summary_documents": [
-        "EX-99.1",
-        "EX-10"
-      ],
-      "summary_item": "1.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1092796",
-      "company": "SMITH & WESSON BRANDS, INC.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - SMITH & WESSON BRANDS, INC. (0001092796) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-486945 Size: 1 MB Item 2.02: Results of Operations and Financial Condition",
-      "items": "Item 2.02: Results of Operations and Financial Condition",
-      "url": "https://www.sec.gov/Archives/edgar/data/1092796/000119312526486945/0001193125-26-486945-index.htm",
-      "accession": "0001193125-26-486945",
-      "ticker": "SWBI",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "For the three and six months ended October 31, 2026, this change resulted in a decrease of $540,000 and $1.1 million, respectively, in the amount of non-GAAP Adjusted EBITDAS compared to the amounts that would have been reported using the previous methodology.",
-        "detail": "Q2 EPS of $0.08/Share; Q2 Adjusted EPS of $0.15/Share",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "For the three and six months ended October 31, 2026, this change resulted in a decrease of $540,000 and $1.1 million, respectively, in the amount of non-GAAP Adjusted EBITDAS compared to the amounts that would have been reported using the previous methodology.",
-        "Q2 EPS of $0.08/Share; Q2 Adjusted EPS of $0.15/Share"
-      ],
-      "body_excerpt": "For the three and six months ended October 31, 2026, this change resulted in a decrease of $540,000 and $1.1 million, respectively, in the amount of non-GAAP Adjusted EBITDAS compared to the amounts that would have been reported using the previous methodology. Q2 EPS of $0.08/Share; Q2 Adjusted EPS of $0.15/Share",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": false,
-        "item": "2.02",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "2.02",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1979005",
-      "company": "Aimei Health Technology Co., Ltd.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Aimei Health Technology Co., Ltd. (0001979005) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055253 Size: 266 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-      "items": "Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/0001493152-26-055253-index.htm",
-      "accession": "0001493152-26-055253",
-      "ticker": "AFJKU",
-      "exchange": "NASDAQ",
-      "summary_quality": "low"
-    },
-    {
-      "cik": "1899883",
-      "company": "FTAI Infrastructure Inc.",
-      "form": "8-K/A",
-      "filing_date": "2026-12-03",
-      "title": "8-K/A - FTAI Infrastructure Inc. (0001899883) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001899883-26-000048 Size: 394 KB Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1899883/000189988326000048/0001899883-26-000048-index.htm",
-      "accession": "0001899883-26-000048",
-      "ticker": "FIP",
+      "title": "6-K - Tungray Technologies Inc (0001943444) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001096906-26-001928 Size: 53 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1943444/000109690626001928/0001096906-26-001928-index.htm",
+      "accession": "0001096906-26-001928",
+      "ticker": "TRSG",
       "exchange": "NASDAQ"
     },
     {
-      "cik": "1411690",
-      "company": "Bionano Genomics, Inc.",
-      "form": "8-K",
+      "cik": "1434754",
+      "company": "SAFE BULKERS, INC.",
+      "form": "6-K",
       "filing_date": "2026-12-03",
-      "title": "8-K - Bionano Genomics, Inc. (0001411690) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001411690-26-000062 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/0001411690-26-000062-index.htm",
-      "accession": "0001411690-26-000062",
-      "ticker": "BNGO",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "Under the terms of a separate securities purchase agreement with the Insiders, Bionano has agreed to sell approximately 172,000 shares of its common stock at a purchase price of $0.871 per share, which represents the consolidated closing bid price on December 1, 2026.",
-        "detail": "Under the terms of the securities purchase agreement with the unaffiliated investors, Bionano has agreed to sell approximately 28.5 million shares of its common stock at a purchase price of $0.871 per share and/or, in lieu of common stock to certain investors, pre-funded warrants to purchase shares of common stock at a purchase price of $0.8709 per pre-funded warrant, which equals the per share purchase price less the $0.0001 per share exercise price of each pre-funded warrant.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "Under the terms of a separate securities purchase agreement with the Insiders, Bionano has agreed to sell approximately 172,000 shares of its common stock at a purchase price of $0.871 per share, which represents the consolidated closing bid price on December 1, 2026.",
-        "Under the terms of the securities purchase agreement with the unaffiliated investors, Bionano has agreed to sell approximately 28.5 million shares of its common stock at a purchase price of $0.871 per share and/or, in lieu of common stock to certain investors, pre-funded warrants to purchase shares of common stock at a purchase price of $0.8709 per pre-funded warrant, which equals the per share purchase price less the $0.0001 per share exercise price of each pre-funded warrant."
-      ],
-      "body_excerpt": "Under the terms of a separate securities purchase agreement with the Insiders, Bionano has agreed to sell approximately 172,000 shares of its common stock at a purchase price of $0.871 per share, which represents the consolidated closing bid price on December 1, 2026. Under the terms of the securities purchase agreement with the unaffiliated investors, Bionano has agreed to sell approximately 28.5 million shares of its common stock at a purchase price of $0.871 per share and/or, in lieu of common stock to certain investors, pre-funded warrants to purchase shares of common stock at a purchase price of $0.8709 per pre-funded warrant, which equals the per share purchase price less the $0.0001 per share exercise price of each pre-funded warrant.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": true,
-        "has_future": false,
-        "item": "1.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1/EX-10",
-      "summary_documents": [
-        "EX-99.1",
-        "EX-10"
-      ],
-      "summary_item": "1.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1904286",
-      "company": "MIRA PHARMACEUTICALS, INC.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - MIRA PHARMACEUTICALS, INC. (0001904286) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055248 Size: 252 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226055248/0001493152-26-055248-index.htm",
-      "accession": "0001493152-26-055248",
-      "ticker": "MIRA",
-      "exchange": "NASDAQ",
-      "structured_summary": {
-        "event": "potential, mechanism of action, development plans, regulatory pathway, safety profile, efficacy, anticipated clinical development, commercialization",
-        "detail": "therapeutic activity: Pain relief comparable in magnitude to celecoxib in a 21-day chronic",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "potential, mechanism of action, development plans, regulatory pathway, safety profile, efficacy, anticipated clinical development, commercialization",
-        "therapeutic activity: Pain relief comparable in magnitude to celecoxib in a 21-day chronic"
-      ],
-      "body_excerpt": "potential, mechanism of action, development plans, regulatory pathway, safety profile, efficacy, anticipated clinical development, commercialization therapeutic activity: Pain relief comparable in magnitude to celecoxib in a 21-day chronic",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": false,
-        "has_date": false,
-        "has_duration": false,
-        "has_future": true,
-        "item": "7.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "7.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1580808",
-      "company": "A10 Networks, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - A10 Networks, Inc. (0001580808) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-486925 Size: 382 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1580808/000119312526486925/0001193125-26-486925-index.htm",
-      "accession": "0001193125-26-486925",
-      "ticker": "ATEN",
-      "exchange": "NYSE",
-      "structured_summary": {
-        "event": "The offering is expected to close on December 4, 2026, subject to",
-        "detail": "gross proceeds from the offering are expected to be approximately $152.5 million, before deducting underwriting discounts and commissions and estimated offering expenses.",
-        "event_source": "EX-99.1",
-        "detail_source": "EX-99.1",
-        "quality": "high"
-      },
-      "investor_summary_sentences": [
-        "The offering is expected to close on December 4, 2026, subject to",
-        "gross proceeds from the offering are expected to be approximately $152.5 million, before deducting underwriting discounts and commissions and estimated offering expenses."
-      ],
-      "body_excerpt": "The offering is expected to close on December 4, 2026, subject to gross proceeds from the offering are expected to be approximately $152.5 million, before deducting underwriting discounts and commissions and estimated offering expenses.",
-      "summary_quality": "high",
-      "summary_flags": {
-        "has_amount_or_percent": true,
-        "has_date": true,
-        "has_duration": false,
-        "has_future": true,
-        "item": "1.01",
-        "freshness_checked": true,
-        "has_current_action": true
-      },
-      "summary_source": "EX-99.1",
-      "summary_documents": [
-        "EX-99.1"
-      ],
-      "summary_item": "1.01",
-      "summary_filing_date": "2026-12-03",
-      "summary_freshness_version": "0.2.17"
-    },
-    {
-      "cik": "1418819",
-      "company": "Iridium Communications Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Iridium Communications Inc. (0001418819) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001418819-26-000055 Size: 136 KB Item 7.01: Regulation FD Disclosure",
-      "items": "Item 7.01: Regulation FD Disclosure",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000055/0001418819-26-000055-index.htm",
-      "accession": "0001418819-26-000055",
-      "ticker": "IRDM",
-      "exchange": "NASDAQ",
-      "summary_quality": "low"
-    },
-    {
-      "cik": "828146",
-      "company": "INTERLINK ELECTRONICS INC",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - INTERLINK ELECTRONICS INC (0000828146) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134303 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/828146/000110465926134303/0001104659-26-134303-index.htm",
-      "accession": "0001104659-26-134303",
-      "ticker": "LINK",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1130598",
-      "company": "Traws Pharma, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Traws Pharma, Inc. (0001130598) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134301 Size: 191 KB Item 5.07: Submission of Matters to a Vote of Security Holders",
-      "items": "Item 5.07: Submission of Matters to a Vote of Security Holders",
-      "url": "https://www.sec.gov/Archives/edgar/data/1130598/000110465926134301/0001104659-26-134301-index.htm",
-      "accession": "0001104659-26-134301",
-      "ticker": "TRAW",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1035092",
-      "company": "SHORE BANCSHARES INC",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - SHORE BANCSHARES INC (0001035092) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001035092-26-000066 Size: 3 MB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000066/0001035092-26-000066-index.htm",
-      "accession": "0001035092-26-000066",
-      "ticker": "SHBI",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "45919",
-      "company": "HARTE HANKS INC",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - HARTE HANKS INC (0000045919) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001628280-26-077017 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/45919/000162828026077017/0001628280-26-077017-index.htm",
-      "accession": "0001628280-26-077017",
-      "ticker": "HHS",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1840439",
-      "company": "Biomea Fusion, Inc.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Biomea Fusion, Inc. (0001840439) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-486680 Size: 155 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-      "items": "Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1840439/000119312526486680/0001193125-26-486680-index.htm",
-      "accession": "0001193125-26-486680",
-      "ticker": "BMEA",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "700565",
-      "company": "FIRST MID BANCSHARES, INC.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - FIRST MID BANCSHARES, INC. (0000700565) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001171843-26-007883 Size: 192 KB Item 8.01: Other Events",
-      "items": "Item 8.01: Other Events",
-      "url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007883/0001171843-26-007883-index.htm",
-      "accession": "0001171843-26-007883",
-      "ticker": "FMBH",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "763907",
-      "company": "FIRST UNITED CORP/MD/",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - FIRST UNITED CORP/MD/ (0000763907) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134192 Size: 192 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/763907/000110465926134192/0001104659-26-134192-index.htm",
-      "accession": "0001104659-26-134192",
-      "ticker": "FUNC",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1024795",
-      "company": "HELIOS TECHNOLOGIES, INC.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - HELIOS TECHNOLOGIES, INC. (0001024795) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-486210 Size: 169 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526486210/0001193125-26-486210-index.htm",
-      "accession": "0001193125-26-486210",
-      "ticker": "HLIO",
+      "title": "6-K - SAFE BULKERS, INC. (0001434754) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001317861-26-000061 Size: 167 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000061/0001317861-26-000061-index.htm",
+      "accession": "0001317861-26-000061",
+      "ticker": "SB-PD",
       "exchange": "NYSE"
     },
     {
-      "cik": "357294",
-      "company": "HOVNANIAN ENTERPRISES INC",
-      "form": "8-K",
+      "cik": "1804469",
+      "company": "Guardforce AI Co., Ltd.",
+      "form": "6-K",
       "filing_date": "2026-12-03",
-      "title": "8-K - HOVNANIAN ENTERPRISES INC (0000357294) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001753926-26-002308 Size: 1 MB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626002308/0001753926-26-002308-index.htm",
-      "accession": "0001753926-26-002308",
-      "ticker": "HOVNP",
+      "title": "6-K - Guardforce AI Co., Ltd. (0001804469) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126517 Size: 67 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1804469/000121390026126517/0001213900-26-126517-index.htm",
+      "accession": "0001213900-26-126517",
+      "ticker": "GFAI",
       "exchange": "NASDAQ"
     },
     {
-      "cik": "12659",
-      "company": "H&R BLOCK INC",
-      "form": "8-K",
+      "cik": "1789299",
+      "company": "UTime Ltd",
+      "form": "6-K",
       "filing_date": "2026-12-03",
-      "title": "8-K - H&R BLOCK INC (0000012659) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0000012659-26-000049 Size: 186 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/0000012659-26-000049-index.htm",
-      "accession": "0000012659-26-000049",
-      "ticker": "HRB",
-      "exchange": "NYSE"
-    },
-    {
-      "cik": "744187",
-      "company": "REX AMERICAN RESOURCES Corp",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - REX AMERICAN RESOURCES Corp (0000744187) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0000930413-26-003619 Size: 295 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/744187/000093041326003619/0000930413-26-003619-index.htm",
-      "accession": "0000930413-26-003619",
-      "ticker": "REX",
-      "exchange": "NYSE"
-    },
-    {
-      "cik": "2051985",
-      "company": "Iron Horse Acquisition II Corp.",
-      "form": "8-K",
-      "filing_date": "2026-12-03",
-      "title": "8-K - Iron Horse Acquisition II Corp. (0002051985) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126243 Size: 308 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026126243/0001213900-26-126243-index.htm",
-      "accession": "0001213900-26-126243",
-      "ticker": "IRHOU",
+      "title": "6-K - UTime Ltd (0001789299) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055286 Size: 141 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1789299/000149315226055286/0001493152-26-055286-index.htm",
+      "accession": "0001493152-26-055286",
+      "ticker": "FXHO",
       "exchange": "NASDAQ"
     },
     {
-      "cik": "2048951",
-      "company": "Teamshares Inc",
-      "form": "8-K",
+      "cik": "1548536",
+      "company": "Santacruz Silver Mining Ltd.",
+      "form": "6-K",
       "filing_date": "2026-12-03",
-      "title": "8-K - Teamshares Inc (0002048951) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0002048951-26-000058 Size: 260 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/2048951/000204895126000058/0002048951-26-000058-index.htm",
-      "accession": "0002048951-26-000058",
-      "ticker": "TMSWW",
+      "title": "6-K - Santacruz Silver Mining Ltd. (0001548536) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055281 Size: 131 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226055281/0001493152-26-055281-index.htm",
+      "accession": "0001493152-26-055281",
+      "ticker": "SCZM",
       "exchange": "NASDAQ"
     },
     {
-      "cik": "14707",
-      "company": "CALERES INC",
-      "form": "8-K",
+      "cik": "909327",
+      "company": "Suzano S.A.",
+      "form": "6-K",
       "filing_date": "2026-12-03",
-      "title": "8-K - CALERES INC (0000014707) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0000014707-26-000172 Size: 1 MB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "items": "Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000172/0000014707-26-000172-index.htm",
-      "accession": "0000014707-26-000172",
-      "ticker": "CAL",
+      "title": "6-K - Suzano S.A. (0000909327) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0000909327-26-000103 Size: 399 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/909327/000090932726000103/0000909327-26-000103-index.htm",
+      "accession": "0000909327-26-000103",
+      "ticker": "SUZ",
       "exchange": "NYSE"
+    },
+    {
+      "cik": "1732379",
+      "company": "Blue Moon Metals Inc.",
+      "form": "6-K",
+      "filing_date": "2026-12-03",
+      "title": "6-K - Blue Moon Metals Inc. (0001732379) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001554855-26-002462 Size: 91 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002462/0001554855-26-002462-index.htm",
+      "accession": "0001554855-26-002462",
+      "ticker": "BMM",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "1347426",
+      "company": "Macro Bank Inc.",
+      "form": "6-K",
+      "filing_date": "2026-12-03",
+      "title": "6-K - Macro Bank Inc. (0001347426) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134379 Size: 18 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1347426/000110465926134379/0001104659-26-134379-index.htm",
+      "accession": "0001104659-26-134379",
+      "ticker": "BMA",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1837493",
+      "company": "QTREX Quantum Ltd.",
+      "form": "6-K",
+      "filing_date": "2026-12-03",
+      "title": "6-K - QTREX Quantum Ltd. (0001837493) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001185185-26-005762 Size: 545 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526005762/0001185185-26-005762-index.htm",
+      "accession": "0001185185-26-005762",
+      "ticker": "QTEX",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "1001290",
+      "company": "CREDICORP LTD",
+      "form": "6-K",
+      "filing_date": "2026-12-03",
+      "title": "6-K - CREDICORP LTD (0001001290) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001001290-26-000020 Size: 821 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001290/000100129026000020/0001001290-26-000020-index.htm",
+      "accession": "0001001290-26-000020",
+      "ticker": "BAP",
+      "exchange": "NYSE"
+    },
+    {
+      "cik": "1861841",
+      "company": "Arbe Robotics Ltd.",
+      "form": "6-K",
+      "filing_date": "2026-12-03",
+      "title": "6-K - Arbe Robotics Ltd. (0001861841) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126484 Size: 17 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861841/000121390026126484/0001213900-26-126484-index.htm",
+      "accession": "0001213900-26-126484",
+      "ticker": "ARBE",
+      "exchange": "NASDAQ"
+    },
+    {
+      "cik": "1026785",
+      "company": "HIGHWAY HOLDINGS LTD",
+      "form": "6-K",
+      "filing_date": "2026-12-03",
+      "title": "6-K - HIGHWAY HOLDINGS LTD (0001026785) (Filer)",
+      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126485 Size: 143 KB",
+      "items": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1026785/000121390026126485/0001213900-26-126485-index.htm",
+      "accession": "0001213900-26-126485",
+      "ticker": "HIHO",
+      "exchange": "NASDAQ"
     },
     {
       "cik": "1997377",
@@ -2600,136 +2727,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2024258/000149315226055145/0001493152-26-055145-index.htm",
       "accession": "0001493152-26-055145",
       "ticker": "POAS",
-      "exchange": "NYSE"
-    },
-    {
-      "cik": "1375877",
-      "company": "Canadian Solar Inc.",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - Canadian Solar Inc. (0001375877) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134061 Size: 459 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1375877/000110465926134061/0001104659-26-134061-index.htm",
-      "accession": "0001104659-26-134061",
-      "ticker": "CSIQ",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "2018222",
-      "company": "707 Cayman Holdings Ltd.",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - 707 Cayman Holdings Ltd. (0002018222) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055133 Size: 52 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/2018222/000149315226055133/0001493152-26-055133-index.htm",
-      "accession": "0001493152-26-055133",
-      "ticker": "JEM",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1964314",
-      "company": "JBDI Holdings Ltd",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - JBDI Holdings Ltd (0001964314) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001493152-26-055126 Size: 26 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1964314/000149315226055126/0001493152-26-055126-index.htm",
-      "accession": "0001493152-26-055126",
-      "ticker": "JBDI",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1829118",
-      "company": "Tuya Inc.",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - Tuya Inc. (0001829118) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001104659-26-134012 Size: 1 MB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1829118/000110465926134012/0001104659-26-134012-index.htm",
-      "accession": "0001104659-26-134012",
-      "ticker": "TUYA",
-      "exchange": "NYSE"
-    },
-    {
-      "cik": "1748797",
-      "company": "BRP Inc.",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - BRP Inc. (0001748797) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-485851 Size: 36 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1748797/000119312526485851/0001193125-26-485851-index.htm",
-      "accession": "0001193125-26-485851",
-      "ticker": "DOO",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1966041",
-      "company": "DSC Holdings Ltd.",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - DSC Holdings Ltd. (0001966041) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001171843-26-007870 Size: 96 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1966041/000117184326007870/0001171843-26-007870-index.htm",
-      "accession": "0001171843-26-007870",
-      "ticker": "DSC",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1748797",
-      "company": "BRP Inc.",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - BRP Inc. (0001748797) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-485845 Size: 223 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1748797/000119312526485845/0001193125-26-485845-index.htm",
-      "accession": "0001193125-26-485845",
-      "ticker": "DOO",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1748797",
-      "company": "BRP Inc.",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - BRP Inc. (0001748797) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-485844 Size: 1 MB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1748797/000119312526485844/0001193125-26-485844-index.htm",
-      "accession": "0001193125-26-485844",
-      "ticker": "DOO",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1974044",
-      "company": "MoneyHero Ltd",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - MoneyHero Ltd (0001974044) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001213900-26-126172 Size: 296 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1974044/000121390026126172/0001213900-26-126172-index.htm",
-      "accession": "0001213900-26-126172",
-      "ticker": "MNYWW",
-      "exchange": "NASDAQ"
-    },
-    {
-      "cik": "1263043",
-      "company": "SHINHAN FINANCIAL GROUP CO LTD",
-      "form": "6-K",
-      "filing_date": "2026-12-03",
-      "title": "6-K - SHINHAN FINANCIAL GROUP CO LTD (0001263043) (Filer)",
-      "summary": "Filed: 2026-12-03 AccNo: 0001193125-26-485783 Size: 43 KB",
-      "items": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1263043/000119312526485783/0001193125-26-485783-index.htm",
-      "accession": "0001193125-26-485783",
-      "ticker": "SHG",
       "exchange": "NYSE"
     }
   ]
